@@ -1510,7 +1510,23 @@ footer a { color: var(--blue); font-weight: 650; }
   .content-section { break-inside: avoid; box-shadow: none; }
 }
 
-  </style>
+  
+.keep-exploring {
+  width: min(100% - 60px, 1420px);
+  margin: 0 auto;
+  padding: 30px 0 6px;
+  border-top: 1px solid var(--line);
+}
+.keep-exploring > p { margin: 0 0 12px; font-size: 12px; font-weight: 600; color: var(--ink); }
+.keep-exploring nav { display: flex; flex-wrap: wrap; gap: 10px; }
+.keep-exploring a {
+  display: inline-block; padding: 10px 14px; border: 1px solid var(--line);
+  border-radius: 10px; text-decoration: none; color: var(--ink);
+  font-size: 11px; line-height: 1.5; background: transparent;
+}
+.keep-exploring a:hover { border-color: var(--ink-soft); }
+@media print { .keep-exploring { display: none; } }
+</style>
   <script>
     try {
       const language = localStorage.getItem("atlas-language") || (navigator.language.toLowerCase().startsWith("zh") ? "zh" : "en");
@@ -1823,6 +1839,7 @@ footer a { color: var(--blue); font-weight: 650; }
     <div class="search-results" id="search-results"></div>
   </dialog>
 
+  <section class="keep-exploring" aria-label="Related resources"><p><span data-en>Keep exploring — more by the same author:</span><span data-zh>延伸探索——同一位作者的其他資源：</span></p><nav><a href="https://tomclin.github.io/llm-architecture-guide/"><span data-en>LLM Architecture Guide — how the engine works inside</span><span data-zh>LLM 架構互動指南——引擎蓋下怎麼運作</span></a><a href="https://tomclin.github.io/ai-course-101/trilogy.html"><span data-en>AI Working Series — hands-on workshops (Mandarin-first)</span><span data-zh>AI 好同事三部曲——實作工作坊</span></a><a href="https://tomclin.github.io/ai-course-101/map.html"><span data-en>The Agent map — Model + Harness on one page</span><span data-zh>課程涵蓋地圖——一張圖看懂 Model＋Harness</span></a></nav></section>
   <footer>
     <div>
       <span class="brand-mark">A/C</span>
