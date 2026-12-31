@@ -1,7 +1,7 @@
 # Content coverage
 
-Release: `1.0-release`  
-Audit date: 2026-07-31
+Release: `1.1-release`  
+Count date: 2026-12-31
 
 ## Canonical coverage
 
@@ -15,9 +15,12 @@ Audit date: 2026-07-31
 | Governance | 5 | 5 | 5 |
 | Limitations | 4 | 4 | 4 |
 | Extended concepts | 4 | 4 | 4 |
-| **Total** | **55** | **55** | **55** |
+| Harness Controls (v1.1, not on the poster) | 5 | 5 | 5 |
+| **Total** | **60** | **60** | **60** |
 
-There are 110 localized Markdown chapters. English source content contains 153,836 characters; Traditional Chinese source content contains 59,564 characters.
+There are 120 localized Markdown chapters. English source content contains 182,738 characters; Traditional Chinese source content contains 72,170 characters.
+
+The five new chapters were drafted in both languages with AI tools on 2026-12-31, reviewed in a second AI pass, and have not yet had an independent human edit.
 
 ## Required chapter layers
 
@@ -25,7 +28,7 @@ Every chapter contains all eight canonical sections in both languages:
 
 - Overview / 總覽
 - Mental Model / 心智模型
-- Why It Exists / 為何需要這項能力
+- Why It Exists / 為何需要這項能力 (為何存在這種限制 in the four limitation chapters and Prompt Injection)
 - Real Examples / 真實案例
 - Common Misunderstandings / 常見誤解
 - Try It Yourself / 動手試試

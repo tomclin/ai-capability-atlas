@@ -6,17 +6,18 @@ The poster remains the stable map. The atlas adds canonical explanations, four r
 
 ## Release files
 
-- `../AI-Capability-Atlas-v1.0.html` — the complete standalone artifact. It contains the application, poster, styles, data, and all 110 localized chapters in one file.
-- `../ai-capability-atlas-v1.0-github-pages.zip` — the upload-ready GitHub Pages package. Its root `index.html` is the same standalone artifact.
+- `../AI-Capability-Atlas-v1.1.html` — the complete standalone artifact. It contains the application, poster, styles, data, and all 120 localized chapters in one file.
+- `../AI-Capability-Atlas-v1.0.html` and `../ai-capability-atlas-v1.0-github-pages.zip` — the previous release, kept unchanged. No v1.1 zip has been built.
 - This folder — editable source, Markdown content, build scripts, and validation tools.
 
-## v1.0 coverage
+## v1.1 coverage
 
-- 55 canonical capability and concept routes
-- 55 English chapters and 55 human-edited Traditional Chinese chapters
+- 60 canonical capability and concept routes
+- 60 English chapters and 60 Traditional Chinese chapters
 - Eight sections per chapter: overview, mental model, purpose, examples, misconceptions, exercise, deep dive, and references
 - Four reading depths: 30 seconds, 3 minutes, 15 minutes, and deep dive
-- 57 accessible poster hotspots
+- 57 accessible poster hotspots; the five Harness Controls nodes are not on the poster
+- A `layer` label on every node: model, harness, or you
 - Browsing by capability, question, use case, and problem
 - Curated concept search, including ordered results for `hallucination` and `remember`
 - Two guided journeys, six capability stacks, and six boundary comparisons
@@ -26,7 +27,7 @@ The poster remains the stable map. The atlas adds canonical explanations, four r
 
 ## Use the standalone artifact
 
-Double-click `AI-Capability-Atlas-v1.0.html` to open it in a browser. It has no runtime file dependencies and does not need a local server.
+Double-click `AI-Capability-Atlas-v1.1.html` to open it in a browser. It has no runtime file dependencies and does not need a local server.
 
 To publish it as a one-file GitHub Pages site:
 
@@ -34,8 +35,6 @@ To publish it as a one-file GitHub Pages site:
 2. Put `index.html` at the repository root.
 3. In GitHub, open **Settings → Pages**.
 4. Select **Deploy from a branch**, then choose the branch and `/ (root)`.
-
-Alternatively, extract `ai-capability-atlas-v1.0-github-pages.zip` into the repository root and enable Pages.
 
 Hash routes such as `#/capability/memory` work without server redirects.
 
@@ -52,8 +51,8 @@ ai-capability-atlas/
 │   ├── favicon.svg
 │   └── periodic-table-ai-colleague.png
 ├── content/
-│   ├── en/        # 55 Markdown chapters
-│   └── zh-TW/     # 55 Markdown chapters
+│   ├── en/        # 60 Markdown chapters
+│   └── zh-TW/     # 60 Markdown chapters
 ├── data/
 │   ├── atlas.js   # taxonomy, relationships, search, journeys
 │   └── content.js # generated embedded chapter data
@@ -79,7 +78,7 @@ The site calls no OpenAI API, no AI service, and no backend. Search and chapter 
 
 ## Release evidence
 
-See `CONTENT-COVERAGE.md`, `QA-REPORT.md`, and `RELEASE-NOTES-v1.0.md`.
+See `CONTENT-COVERAGE.md`, `QA-REPORT.md`, `RELEASE-NOTES-v1.1.md`, and `RELEASE-NOTES-v1.0.md`.
 
 ## Attribution
 
