@@ -15,7 +15,7 @@ Count date: 2026-12-31
 | Governance | 5 | 5 | 5 |
 | Limitations | 4 | 4 | 4 |
 | Extended concepts | 4 | 4 | 4 |
-| Harness Controls (v1.1, not on the poster) | 5 | 5 | 5 |
+| Harness Controls (v1.1) | 5 | 5 | 5 |
 | **Total** | **60** | **60** | **60** |
 
 There are 120 localized Markdown chapters. English source content contains 182,738 characters; Traditional Chinese source content contains 72,170 characters.

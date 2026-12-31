@@ -5,7 +5,7 @@ Status: built, validated locally, and published 2026-12-31.
 
 ## What changed
 
-- Added a ninth category, **Harness Controls**, with five new bilingual nodes: Model and Harness, Prompt Injection, Defaults, Revocation, and Skills. They are atlas additions and do not appear on the poster.
+- Added a ninth category, **Harness Controls**, with five new bilingual nodes: Model and Harness, Prompt Injection, Defaults, Revocation, and Skills. Poster v1.1 adds them as a new band; the rest of the poster is pixel-identical to v1.0 apart from one legend row and the version number.
 - Added a `layer` field (`model`, `harness`, `you`) to all 60 nodes, shown as a small label in the node metadata panel. There is no layer filter yet.
 - Added relationship links from existing nodes to the new ones, four search intents, and Chinese labels for the new question and problem routes.
 - Revised 11 existing chapters in both languages (agents, delegation, actions, services, accountability, memory, personalization, privacy, connectors, messages, safety): standing agents, prompt injection, where memory is viewed and deleted, MCP, and other people's data.
@@ -25,7 +25,7 @@ The live v1.0 site carried manual edits that the source did not. They are now in
 
 ## Unchanged
 
-The poster image, its 57 hotspots, the two journeys, six stacks, and six comparisons are unchanged. `AI-Capability-Atlas-v1.0.html` and the v1.0 zip remain in place. No v1.1 zip was built.
+The two journeys, six stacks, and six comparisons are unchanged. `AI-Capability-Atlas-v1.0.html` and the v1.0 zip remain in place. No v1.1 zip was built.
 
 ## Known boundary
 

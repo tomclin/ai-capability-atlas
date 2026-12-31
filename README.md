@@ -16,7 +16,7 @@ The poster remains the stable map. The atlas adds canonical explanations, four r
 - 60 English chapters and 60 Traditional Chinese chapters
 - Eight sections per chapter: overview, mental model, purpose, examples, misconceptions, exercise, deep dive, and references
 - Four reading depths: 30 seconds, 3 minutes, 15 minutes, and deep dive
-- 57 accessible poster hotspots; the five Harness Controls nodes are not on the poster
+- 62 accessible poster hotspots; poster v1.1 adds a Harness Controls band with five tiles
 - A `layer` label on every node: model, harness, or you
 - Browsing by capability, question, use case, and problem
 - Curated concept search, including ordered results for `hallucination` and `remember`

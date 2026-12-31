@@ -12,7 +12,7 @@ Verdict: **Passes automated validation and the browser checks listed below. A se
 | --- | --- |
 | Canonical nodes | Pass: 60 |
 | Nodes with a valid layer | Pass: 60 |
-| Poster hotspots | Pass: 57, unchanged |
+| Poster hotspots | Pass: 62 (57 recalculated for the taller poster, 5 new) |
 | Localized chapters | Pass: 120, eight sections each |
 | Chapter headings mapped to a reading depth | Pass |
 | Links between chapters | Pass: no missing targets |
