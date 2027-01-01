@@ -1847,7 +1847,7 @@ footer a { color: var(--blue); font-weight: 650; }
       <p><span data-en>Concept &amp; framework: Tom Lin — General Manager, Hi-Mandarin. Built with AI tools (Claude Code &amp; Codex).</span><span data-zh>概念與框架：林中致（Tom Lin）— Hi-Mandarin 總經理。以 AI 工具製作（Claude Code、Codex）。</span></p>
     </div>
     <div>
-      <span>Framework v1.0</span>
+      <span>Framework v1.1</span>
       <a href="#/poster"><span data-en>Return to map</span><span data-zh>回到地圖</span></a>
     </div>
   </footer>
@@ -2117,8 +2117,9 @@ footer a { color: var(--blue); font-weight: 650; }
     ["send-messages", "update-records", "trigger-workflows", "interact-services", "execute-actions", "control-devices"],
     [60.8, 72.6], [48.65, 54.35, 60.35], [11.55, 11.55], [5.3, 5.65, 6.3],
   );
-  ["delegate", "iterate", "monitor", "complete"].forEach((slug, i) => spot(slug, 85.45, 14.15 + i * 6.2, 13.25, 6.0));
-  ["safety", "alignment", "privacy", "verification", "accountability"].forEach((slug, i) => spot(slug, 85.45, 46.25 + i * 4.55, 13.25, 4.45));
+  // Rows in these two columns are uneven on the poster, so each tile has its own measured top and height (v1.0 percentages).
+  [["delegate", 14.65, 5.15], ["iterate", 19.8, 4.6], ["monitor", 24.4, 5.9], ["complete", 30.3, 5.15]].forEach(([slug, y, h]) => spot(slug, 85.45, y, 13.25, h));
+  [["safety", 45.7, 3.7], ["alignment", 49.4, 4.6], ["privacy", 54.0, 4.7], ["verification", 58.7, 3.2], ["accountability", 61.9, 4.7]].forEach(([slug, y, h]) => spot(slug, 85.45, y, 13.25, h));
   ["knowledge-limitations", "reasoning-limitations", "behavior-limitations", "execution-limitations"].forEach((slug, i) => spot(slug, 2.25 + i * 12.55, 72.8, 12.35, 11.75));
   ["attention", "reasoning", "memory", "rag", "tools", "agents"].forEach((slug, i) => spot(slug, 53.25 + i * 7.55, 73.8, 7.25, 9.75, "foundation"));
 
